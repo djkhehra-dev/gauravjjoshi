@@ -10,3 +10,4 @@
 <!-- LOVABLE:END -->
 
 - Keep homepage-only sections as focused components imported by the index route, so page-specific behavior does not leak into shared chrome.
+- Allow a project to provide an optional Vimeo privacy hash and append it to that project’s embed URL without changing other players.

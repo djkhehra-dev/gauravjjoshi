@@ -242,13 +242,14 @@ export type Project = {
     category: string;
     thumbnail: string;
     vimeoId: string;
+    vimeoHash?: string;
     heading: string;
     description: string;
     credits: string[];
     stills: string[];
 };
 
-export const projects: Project[] = [
+const existingProjects: Project[] = [
     ["Zero Man of India", "zero-man-of-india", "2023", "Director’s Cut", cover01, "862934611"],
     ["Talisman Awards", "talisman-awards", "2025", "Commercial", cover02, "1095198576"],
     ["Thaaragai Aarathana", "thaaragai-aarathana", "2025", "Film", thaaragaiCover, "1043248175"],
@@ -404,6 +405,29 @@ export const projects: Project[] = [
                                                     ? goodEarthStills
                                                     : [thumbnail, thumbnail, thumbnail, thumbnail],
 })) as Project[];
+
+const taangProject: Project = {
+    title: "Taang",
+    slug: "taang",
+    year: "2026",
+    category: "Film",
+    thumbnail: "",
+    vimeoId: "1249052462",
+    vimeoHash: "0d34d77032",
+    heading: "Taang",
+    description: "Taang, directed by Gaurav J Joshi.",
+    credits: [
+        "Director: Gaurav J Joshi",
+        "DP / Editor / Colorist: Moon Bohra",
+    ],
+    stills: [],
+};
+
+export const projects: Project[] = [
+    ...existingProjects.slice(0, 6),
+    taangProject,
+    ...existingProjects.slice(6),
+];
 
 export function getProject(slug: string) {
     return projects.find((project) => project.slug === slug);
