@@ -10,7 +10,8 @@
 - [x] Match the supplied open-menu screenshot with compact horizontal links, divider, and dotted close icon
 - [x] Add Gaurav's full biography and recognition details to the reference-matched contact page
 - [x] Restyle the centered identity as an editorial serif wordmark with a muted FILM DIRECTOR subtitle
-- [ ] Add Taang in the fourth-row opening slot with its supplied thumbnail, Vimeo embed, credits, and ordered stills
+- [x] Add Taang in the fourth-row opening slot with its supplied thumbnail, Vimeo embed, credits, page metadata, and supplied still
+- [ ] Confirm Vimeo playback when Vimeo responds to the preview player
 
 - [x] Reduce the homepage social footer to a smaller, minimal scale
 - [x] Replace the Zero Man of India placeholder stills with eight supplied film screengrabs

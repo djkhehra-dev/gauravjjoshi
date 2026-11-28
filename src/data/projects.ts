@@ -10,6 +10,7 @@ import cover09 from "@/assets/vimeo-09.jpg";
 import cover10 from "@/assets/vimeo-10.jpg";
 import cover12 from "@/assets/vimeo-12.jpg";
 import thaaragaiCover from "@/assets/thaaragai-aarathana.jpg";
+import taangThumbnail from "@/assets/taang.jpg.asset.json";
 import talismanStill01 from "@/assets/talisman-stills/talisman-01.jpg";
 import talismanStill02 from "@/assets/talisman-stills/talisman-02.jpg";
 import talismanStill03 from "@/assets/talisman-stills/talisman-03.jpg";
@@ -411,7 +412,7 @@ const taangProject: Project = {
     slug: "taang",
     year: "2026",
     category: "Film",
-    thumbnail: "",
+    thumbnail: taangThumbnail.url,
     vimeoId: "1249052462",
     vimeoHash: "0d34d77032",
     heading: "Taang",
@@ -420,7 +421,7 @@ const taangProject: Project = {
         "Director: Gaurav J Joshi",
         "DP / Editor / Colorist: Moon Bohra",
     ],
-    stills: [],
+    stills: [taangThumbnail.url],
 };
 
 export const projects: Project[] = [
