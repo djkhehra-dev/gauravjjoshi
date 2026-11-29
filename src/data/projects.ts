@@ -10,6 +10,7 @@ import cover09 from "@/assets/vimeo-09.jpg";
 import cover10 from "@/assets/vimeo-10.jpg";
 import cover12 from "@/assets/vimeo-12.jpg";
 import thaaragaiCover from "@/assets/thaaragai-aarathana.jpg";
+import issWorldEp01Thumbnail from "@/assets/iss-world-ep01.jpg.asset.json";
 import taangThumbnail from "@/assets/taang.jpg.asset.json";
 import talismanStill01 from "@/assets/talisman-stills/talisman-01.jpg";
 import talismanStill02 from "@/assets/talisman-stills/talisman-02.jpg";
@@ -263,6 +264,7 @@ const existingProjects: Project[] = [
     ["#World Environment Day", "world-environment-day", "2023", "Film", cover07, "845965341"],
     ["AAAFx", "aaafx", "2024", "Director’s Cut", cover10, "920151752"],
     ["ISS World - People Make Places | EP 02", "iss-world-people-make-places", "2025", "Film", cover12, "1050458130"],
+    ["ISS World - People Make Places | EP 01", "iss-world-people-make-places-ep-01", "2026", "Film", issWorldEp01Thumbnail.url, "1249053701"],
 ].map(([title, slug, year, category, thumbnail, vimeoId]) => ({
     title,
     slug,
@@ -372,6 +374,10 @@ const existingProjects: Project[] = [
         "Stylist: Nidhi Sharma",
         "Colorist: Manohar Naik",
         "Art: Shelly Sharma", "\n",
+    ] : slug === "iss-world-people-make-places-ep-01" ? [
+        "Director: Gaurav Joshi",
+        "DP: Umang Sampat",
+        "Editor & Colorist: Pranav Patil",
     ] : slug === "iss-world-people-make-places" ? [
         "Director/Producer: Gaurav J Joshi",
         "DP: Umang Sampat",
@@ -380,7 +386,9 @@ const existingProjects: Project[] = [
         "Colorist: Manohar Naik",
         "Music: Artlist.io", "\n",
     ] : ["Director: Gaurav J Joshi", `Category: ${category}`, `Year: ${year}`],
-    stills: slug === "zero-man-of-india"
+    stills: slug === "iss-world-people-make-places-ep-01"
+        ? []
+        : slug === "zero-man-of-india"
         ? zeroManStills
         : slug === "talisman-awards"
             ? talismanStills

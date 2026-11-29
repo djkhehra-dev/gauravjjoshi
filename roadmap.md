@@ -11,7 +11,8 @@
 - [x] Add Gaurav's full biography and recognition details to the reference-matched contact page
 - [x] Restyle the centered identity as an editorial serif wordmark with a muted FILM DIRECTOR subtitle
 - [x] Add Taang in the fourth-row opening slot with its supplied thumbnail, Vimeo embed, credits, page metadata, and supplied still
-- [ ] Confirm Vimeo playback when Vimeo responds to the preview player
+- [ ] Confirm Vimeo playback for Taang and ISS World EP 01 when Vimeo returns a successful response (preview currently returns 401)
+- [x] Add ISS World - People Make Places | EP 01 as the final project using Vimeo video 1249053701
 
 - [x] Reduce the homepage social footer to a smaller, minimal scale
 - [x] Replace the Zero Man of India placeholder stills with eight supplied film screengrabs
