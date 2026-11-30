@@ -12,6 +12,12 @@ import cover12 from "@/assets/vimeo-12.jpg";
 import thaaragaiCover from "@/assets/thaaragai-aarathana.jpg";
 import issWorldEp01Thumbnail from "@/assets/iss-world-ep01.jpg.asset.json";
 import taangThumbnail from "@/assets/taang.jpg.asset.json";
+import issWorldEp01Still01 from "@/assets/iss-world-people-make-places-ep-01-stills/iss-world-ep01-01.jpeg.asset.json";
+import issWorldEp01Still02 from "@/assets/iss-world-people-make-places-ep-01-stills/iss-world-ep01-02.jpeg.asset.json";
+import issWorldEp01Still03 from "@/assets/iss-world-people-make-places-ep-01-stills/iss-world-ep01-03.jpeg.asset.json";
+import issWorldEp01Still04 from "@/assets/iss-world-people-make-places-ep-01-stills/iss-world-ep01-04.jpeg.asset.json";
+import issWorldEp01Still05 from "@/assets/iss-world-people-make-places-ep-01-stills/iss-world-ep01-05.jpeg.asset.json";
+import issWorldEp01Still06 from "@/assets/iss-world-people-make-places-ep-01-stills/iss-world-ep01-06.jpeg.asset.json";
 import talismanStill01 from "@/assets/talisman-stills/talisman-01.jpg";
 import talismanStill02 from "@/assets/talisman-stills/talisman-02.jpg";
 import talismanStill03 from "@/assets/talisman-stills/talisman-03.jpg";
@@ -114,6 +120,15 @@ const issWorldStills = [
     issWorldStill04,
     issWorldStill05,
     issWorldStill06,
+];
+
+const issWorldEp01Stills = [
+    issWorldEp01Still01.url,
+    issWorldEp01Still02.url,
+    issWorldEp01Still03.url,
+    issWorldEp01Still04.url,
+    issWorldEp01Still05.url,
+    issWorldEp01Still06.url,
 ];
 
 const goodEarthStills = [
@@ -387,7 +402,7 @@ const existingProjects: Project[] = [
         "Music: Artlist.io", "\n",
     ] : ["Director: Gaurav J Joshi", `Category: ${category}`, `Year: ${year}`],
     stills: slug === "iss-world-people-make-places-ep-01"
-        ? []
+        ? issWorldEp01Stills
         : slug === "zero-man-of-india"
         ? zeroManStills
         : slug === "talisman-awards"
