@@ -11,7 +11,7 @@ import cover10 from "@/assets/vimeo-10.jpg";
 import cover12 from "@/assets/vimeo-12.jpg";
 import thaaragaiCover from "@/assets/thaaragai-aarathana.jpg";
 import issWorldEp01Thumbnail from "@/assets/iss-world-ep01.jpg.asset.json";
-import taangThumbnail from "@/assets/taang.jpg.asset.json";
+import taangThumbnail from "@/assets/taang-homepage.webp.asset.json";
 import taangStill01 from "@/assets/taang-stills/taang-01.webp.asset.json";
 import taangStill02 from "@/assets/taang-stills/taang-02.webp.asset.json";
 import taangStill03 from "@/assets/taang-stills/taang-03.webp.asset.json";
