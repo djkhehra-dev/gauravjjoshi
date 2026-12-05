@@ -12,6 +12,14 @@ import cover12 from "@/assets/vimeo-12.jpg";
 import thaaragaiCover from "@/assets/thaaragai-aarathana.jpg";
 import issWorldEp01Thumbnail from "@/assets/iss-world-ep01.jpg.asset.json";
 import taangThumbnail from "@/assets/taang.jpg.asset.json";
+import taangStill01 from "@/assets/taang-stills/taang-01.webp.asset.json";
+import taangStill02 from "@/assets/taang-stills/taang-02.webp.asset.json";
+import taangStill03 from "@/assets/taang-stills/taang-03.webp.asset.json";
+import taangStill04 from "@/assets/taang-stills/taang-04.webp.asset.json";
+import taangStill05 from "@/assets/taang-stills/taang-05.webp.asset.json";
+import taangStill06 from "@/assets/taang-stills/taang-06.webp.asset.json";
+import taangStill07 from "@/assets/taang-stills/taang-07.webp.asset.json";
+import taangStill08 from "@/assets/taang-stills/taang-08.webp.asset.json";
 import issWorldEp01Still01 from "@/assets/iss-world-people-make-places-ep-01-stills/iss-world-ep01-01.jpeg.asset.json";
 import issWorldEp01Still02 from "@/assets/iss-world-people-make-places-ep-01-stills/iss-world-ep01-02.jpeg.asset.json";
 import issWorldEp01Still03 from "@/assets/iss-world-people-make-places-ep-01-stills/iss-world-ep01-03.jpeg.asset.json";
@@ -129,6 +137,17 @@ const issWorldEp01Stills = [
     issWorldEp01Still04.url,
     issWorldEp01Still05.url,
     issWorldEp01Still06.url,
+];
+
+const taangStills = [
+    taangStill01.url,
+    taangStill02.url,
+    taangStill03.url,
+    taangStill04.url,
+    taangStill05.url,
+    taangStill06.url,
+    taangStill07.url,
+    taangStill08.url,
 ];
 
 const goodEarthStills = [
@@ -444,7 +463,7 @@ const taangProject: Project = {
         "Director: Gaurav J Joshi",
         "DP / Editor / Colorist: Moon Bohra",
     ],
-    stills: [taangThumbnail.url],
+    stills: taangStills,
 };
 
 export const projects: Project[] = [
