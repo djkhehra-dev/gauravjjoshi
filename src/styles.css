@@ -238,12 +238,12 @@
 .home-recognition-track {
   display: flex;
   width: max-content;
-  animation: recognition-scroll 31s linear infinite;
+  animation: recognition-scroll 41.23s linear infinite;
 }
 
 @media (max-width: 768px) {
     .home-recognition-track {
-        animation-duration: 55s;
+        animation-duration: 73.15s;
     }
 }
 

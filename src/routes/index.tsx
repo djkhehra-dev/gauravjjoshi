@@ -18,7 +18,6 @@ export const Route = createFileRoute("/")({
             { property: "og:description", content: "" },
             { property: "og:type", content: "website" },
             { name: "twitter:card", content: "summary_large_image" },
-            { property: "og:image", content: "/Icon.png" }
         ],
     }),
     component: Index,
@@ -43,7 +42,7 @@ function Index() {
                 </div>
             </div>
             <section aria-label="Selected films" className="video-gallery">
-                {projects.map((project) => (
+                {projects.filter((project) => project.thumbnail.length > 0).map((project) => (
                     <article key={project.slug} className="video-entry">
                         <Link
                             to="/project/$slug"

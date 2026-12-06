@@ -10,6 +10,22 @@ import cover09 from "@/assets/vimeo-09.jpg";
 import cover10 from "@/assets/vimeo-10.jpg";
 import cover12 from "@/assets/vimeo-12.jpg";
 import thaaragaiCover from "@/assets/thaaragai-aarathana.jpg";
+import issWorldEp01Thumbnail from "@/assets/iss-world-ep01.jpg.asset.json";
+import taangThumbnail from "@/assets/taang-homepage.webp.asset.json";
+import taangStill01 from "@/assets/taang-stills/taang-01.webp.asset.json";
+import taangStill02 from "@/assets/taang-stills/taang-02.webp.asset.json";
+import taangStill03 from "@/assets/taang-stills/taang-03.webp.asset.json";
+import taangStill04 from "@/assets/taang-stills/taang-04.webp.asset.json";
+import taangStill05 from "@/assets/taang-stills/taang-05.webp.asset.json";
+import taangStill06 from "@/assets/taang-stills/taang-06.webp.asset.json";
+import taangStill07 from "@/assets/taang-stills/taang-07.webp.asset.json";
+import taangStill08 from "@/assets/taang-stills/taang-08.webp.asset.json";
+import issWorldEp01Still01 from "@/assets/iss-world-people-make-places-ep-01-stills/iss-world-ep01-01.jpeg.asset.json";
+import issWorldEp01Still02 from "@/assets/iss-world-people-make-places-ep-01-stills/iss-world-ep01-02.jpeg.asset.json";
+import issWorldEp01Still03 from "@/assets/iss-world-people-make-places-ep-01-stills/iss-world-ep01-03.jpeg.asset.json";
+import issWorldEp01Still04 from "@/assets/iss-world-people-make-places-ep-01-stills/iss-world-ep01-04.jpeg.asset.json";
+import issWorldEp01Still05 from "@/assets/iss-world-people-make-places-ep-01-stills/iss-world-ep01-05.jpeg.asset.json";
+import issWorldEp01Still06 from "@/assets/iss-world-people-make-places-ep-01-stills/iss-world-ep01-06.jpeg.asset.json";
 import talismanStill01 from "@/assets/talisman-stills/talisman-01.jpg";
 import talismanStill02 from "@/assets/talisman-stills/talisman-02.jpg";
 import talismanStill03 from "@/assets/talisman-stills/talisman-03.jpg";
@@ -112,6 +128,26 @@ const issWorldStills = [
     issWorldStill04,
     issWorldStill05,
     issWorldStill06,
+];
+
+const issWorldEp01Stills = [
+    issWorldEp01Still01.url,
+    issWorldEp01Still02.url,
+    issWorldEp01Still03.url,
+    issWorldEp01Still04.url,
+    issWorldEp01Still05.url,
+    issWorldEp01Still06.url,
+];
+
+const taangStills = [
+    taangStill01.url,
+    taangStill02.url,
+    taangStill03.url,
+    taangStill04.url,
+    taangStill05.url,
+    taangStill06.url,
+    taangStill07.url,
+    taangStill08.url,
 ];
 
 const goodEarthStills = [
@@ -242,13 +278,14 @@ export type Project = {
     category: string;
     thumbnail: string;
     vimeoId: string;
+    vimeoHash?: string;
     heading: string;
     description: string;
     credits: string[];
     stills: string[];
 };
 
-export const projects: Project[] = [
+const existingProjects: Project[] = [
     ["Zero Man of India", "zero-man-of-india", "2023", "Director’s Cut", cover01, "862934611"],
     ["Talisman Awards", "talisman-awards", "2025", "Commercial", cover02, "1095198576"],
     ["Thaaragai Aarathana", "thaaragai-aarathana", "2025", "Film", thaaragaiCover, "1043248175"],
@@ -261,6 +298,7 @@ export const projects: Project[] = [
     ["#World Environment Day", "world-environment-day", "2023", "Film", cover07, "845965341"],
     ["AAAFx", "aaafx", "2024", "Director’s Cut", cover10, "920151752"],
     ["ISS World - People Make Places | EP 02", "iss-world-people-make-places", "2025", "Film", cover12, "1050458130"],
+    ["ISS World - People Make Places | EP 01", "iss-world-people-make-places-ep-01", "2026", "Film", issWorldEp01Thumbnail.url, "1249053701"],
 ].map(([title, slug, year, category, thumbnail, vimeoId]) => ({
     title,
     slug,
@@ -370,6 +408,10 @@ export const projects: Project[] = [
         "Stylist: Nidhi Sharma",
         "Colorist: Manohar Naik",
         "Art: Shelly Sharma", "\n",
+    ] : slug === "iss-world-people-make-places-ep-01" ? [
+        "Director: Gaurav Joshi",
+        "DP: Umang Sampat",
+        "Editor & Colorist: Pranav Patil",
     ] : slug === "iss-world-people-make-places" ? [
         "Director/Producer: Gaurav J Joshi",
         "DP: Umang Sampat",
@@ -378,7 +420,9 @@ export const projects: Project[] = [
         "Colorist: Manohar Naik",
         "Music: Artlist.io", "\n",
     ] : ["Director: Gaurav J Joshi", `Category: ${category}`, `Year: ${year}`],
-    stills: slug === "zero-man-of-india"
+    stills: slug === "iss-world-people-make-places-ep-01"
+        ? issWorldEp01Stills
+        : slug === "zero-man-of-india"
         ? zeroManStills
         : slug === "talisman-awards"
             ? talismanStills
@@ -404,6 +448,29 @@ export const projects: Project[] = [
                                                     ? goodEarthStills
                                                     : [thumbnail, thumbnail, thumbnail, thumbnail],
 })) as Project[];
+
+const taangProject: Project = {
+    title: "Taang",
+    slug: "taang",
+    year: "2026",
+    category: "Film",
+    thumbnail: taangThumbnail.url,
+    vimeoId: "1249052462",
+    vimeoHash: "0d34d77032",
+    heading: "Taang",
+    description: "Taang, directed by Gaurav J Joshi.",
+    credits: [
+        "Director: Gaurav J Joshi",
+        "DP / Editor / Colorist: Moon Bohra",
+    ],
+    stills: taangStills,
+};
+
+export const projects: Project[] = [
+    ...existingProjects.slice(0, 6),
+    taangProject,
+    ...existingProjects.slice(6),
+];
 
 export function getProject(slug: string) {
     return projects.find((project) => project.slug === slug);

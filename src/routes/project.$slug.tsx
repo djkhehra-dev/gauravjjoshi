@@ -41,7 +41,7 @@ function ProjectPage() {
       <article className="project-article">
         <div className="project-player bg-muted">
           <iframe
-            src={`https://player.vimeo.com/video/${project.vimeoId}?title=0&byline=0&portrait=0&color=000000`}
+            src={`https://player.vimeo.com/video/${project.vimeoId}${project.vimeoHash ? `?h=${project.vimeoHash}&` : "?"}title=0&byline=0&portrait=0&color=000000`}
             title={`${project.title} film`}
             className="h-full w-full"
             allow="autoplay; fullscreen; picture-in-picture"
