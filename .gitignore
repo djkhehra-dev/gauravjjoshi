@@ -30,3 +30,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+/.vs/GauravJoshi-dev/config/applicationhost.config
+/.vs
+/src/routeTree.gen.ts
+/package-lock.json

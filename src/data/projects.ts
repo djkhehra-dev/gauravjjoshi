@@ -10,22 +10,22 @@ import cover09 from "@/assets/vimeo-09.jpg";
 import cover10 from "@/assets/vimeo-10.jpg";
 import cover12 from "@/assets/vimeo-12.jpg";
 import thaaragaiCover from "@/assets/thaaragai-aarathana.jpg";
-import issWorldEp01Thumbnail from "@/assets/iss-world-ep01.jpg.asset.json";
-import taangThumbnail from "@/assets/taang-homepage.webp.asset.json";
-import taangStill01 from "@/assets/taang-stills/taang-01.webp.asset.json";
-import taangStill02 from "@/assets/taang-stills/taang-02.webp.asset.json";
-import taangStill03 from "@/assets/taang-stills/taang-03.webp.asset.json";
-import taangStill04 from "@/assets/taang-stills/taang-04.webp.asset.json";
-import taangStill05 from "@/assets/taang-stills/taang-05.webp.asset.json";
-import taangStill06 from "@/assets/taang-stills/taang-06.webp.asset.json";
-import taangStill07 from "@/assets/taang-stills/taang-07.webp.asset.json";
-import taangStill08 from "@/assets/taang-stills/taang-08.webp.asset.json";
-import issWorldEp01Still01 from "@/assets/iss-world-people-make-places-ep-01-stills/iss-world-ep01-01.jpeg.asset.json";
-import issWorldEp01Still02 from "@/assets/iss-world-people-make-places-ep-01-stills/iss-world-ep01-02.jpeg.asset.json";
-import issWorldEp01Still03 from "@/assets/iss-world-people-make-places-ep-01-stills/iss-world-ep01-03.jpeg.asset.json";
-import issWorldEp01Still04 from "@/assets/iss-world-people-make-places-ep-01-stills/iss-world-ep01-04.jpeg.asset.json";
-import issWorldEp01Still05 from "@/assets/iss-world-people-make-places-ep-01-stills/iss-world-ep01-05.jpeg.asset.json";
-import issWorldEp01Still06 from "@/assets/iss-world-people-make-places-ep-01-stills/iss-world-ep01-06.jpeg.asset.json";
+import issWorldEp01Thumbnail from "@/assets/iss-world-ep01.jpg";
+import taangThumbnail from "@/assets/taang-homepage.webp";
+import taangStill01 from "@/assets/taang-stills/taang-01.webp";
+import taangStill02 from "@/assets/taang-stills/taang-02.webp";
+import taangStill03 from "@/assets/taang-stills/taang-03.webp";
+import taangStill04 from "@/assets/taang-stills/taang-04.webp";
+import taangStill05 from "@/assets/taang-stills/taang-05.webp";
+import taangStill06 from "@/assets/taang-stills/taang-06.webp";
+import taangStill07 from "@/assets/taang-stills/taang-07.webp";
+import taangStill08 from "@/assets/taang-stills/taang-08.webp";
+import issWorldEp01Still01 from "@/assets/iss-world-people-make-places-ep-01-stills/iss-world-ep01-01.jpeg";
+import issWorldEp01Still02 from "@/assets/iss-world-people-make-places-ep-01-stills/iss-world-ep01-02.jpeg";
+import issWorldEp01Still03 from "@/assets/iss-world-people-make-places-ep-01-stills/iss-world-ep01-03.jpeg";
+import issWorldEp01Still04 from "@/assets/iss-world-people-make-places-ep-01-stills/iss-world-ep01-04.jpeg";
+import issWorldEp01Still05 from "@/assets/iss-world-people-make-places-ep-01-stills/iss-world-ep01-05.jpeg";
+import issWorldEp01Still06 from "@/assets/iss-world-people-make-places-ep-01-stills/iss-world-ep01-06.jpeg";
 import talismanStill01 from "@/assets/talisman-stills/talisman-01.jpg";
 import talismanStill02 from "@/assets/talisman-stills/talisman-02.jpg";
 import talismanStill03 from "@/assets/talisman-stills/talisman-03.jpg";
@@ -131,23 +131,23 @@ const issWorldStills = [
 ];
 
 const issWorldEp01Stills = [
-    issWorldEp01Still01.url,
-    issWorldEp01Still02.url,
-    issWorldEp01Still03.url,
-    issWorldEp01Still04.url,
-    issWorldEp01Still05.url,
-    issWorldEp01Still06.url,
+    issWorldEp01Still01,
+    issWorldEp01Still02,
+    issWorldEp01Still03,
+    issWorldEp01Still04,
+    issWorldEp01Still05,
+    issWorldEp01Still06,
 ];
 
 const taangStills = [
-    taangStill01.url,
-    taangStill02.url,
-    taangStill03.url,
-    taangStill04.url,
-    taangStill05.url,
-    taangStill06.url,
-    taangStill07.url,
-    taangStill08.url,
+    taangStill01,
+    taangStill02,
+    taangStill03,
+    taangStill04,
+    taangStill05,
+    taangStill06,
+    taangStill07,
+    taangStill08,
 ];
 
 const goodEarthStills = [
@@ -298,7 +298,7 @@ const existingProjects: Project[] = [
     ["#World Environment Day", "world-environment-day", "2023", "Film", cover07, "845965341"],
     ["AAAFx", "aaafx", "2024", "Director’s Cut", cover10, "920151752"],
     ["ISS World - People Make Places | EP 02", "iss-world-people-make-places", "2025", "Film", cover12, "1050458130"],
-    ["ISS World - People Make Places | EP 01", "iss-world-people-make-places-ep-01", "2026", "Film", issWorldEp01Thumbnail.url, "1249053701"],
+    ["ISS World - People Make Places | EP 01", "iss-world-people-make-places-ep-01", "2026", "Film", issWorldEp01Thumbnail, "1249053701"],
 ].map(([title, slug, year, category, thumbnail, vimeoId]) => ({
     title,
     slug,
@@ -454,7 +454,7 @@ const taangProject: Project = {
     slug: "taang",
     year: "2026",
     category: "Film",
-    thumbnail: taangThumbnail.url,
+    thumbnail: taangThumbnail,
     vimeoId: "1249052462",
     vimeoHash: "0d34d77032",
     heading: "Taang",
