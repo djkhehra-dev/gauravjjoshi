@@ -543,6 +543,10 @@
   .contact-actions { justify-content: space-between; gap: 12px; }
 }
 
+@media (max-width: 767px) {
+  .menu-toggle { position: absolute; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     scroll-behavior: auto !important;
